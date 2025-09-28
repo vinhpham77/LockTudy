@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@android:color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Từ vựng -->
+    <TextView
+        android:id="@+id/wordText"
+        android:text="Vocabulary"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Nghĩa -->
+    <TextView
+        android:id="@+id/meaningText"
+        android:text="Meaning of the word"
+        android:textSize="20sp"
+        android:textColor="@android:color/darker_gray"
+        android:layout_marginBottom="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- 3 nút trạng thái ghi nhớ -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Again -->
+        <Button
+            android:id="@+id/btnAgain"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:drawableTop="@drawable/ic_again"
+            android:drawableTint="@android:color/holo_red_light"
+            android:drawablePadding="4dp"
+            android:text="Again"
+            android:textAllCaps="false"/>
+
+        <!-- Hard -->
+        <Button
+            android:id="@+id/btnHard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:drawableTop="@drawable/ic_hard"
+            android:drawableTint="@android:color/holo_orange_light"
+            android:drawablePadding="4dp"
+            android:text="Hard"
+            android:textAllCaps="false"/>
+
+        <!-- Easy -->
+        <Button
+            android:id="@+id/btnEasy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:drawableTop="@drawable/ic_easy"
+            android:drawableTint="@android:color/holo_green_light"
+            android:drawablePadding="4dp"
+            android:text="Easy"
+            android:textAllCaps="false"/>
+    </LinearLayout>
+
+    <!-- Từ vựng -->
+    <TextView
+        android:id="@+id/word"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Word"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Nghĩa -->
+    <TextView
+        android:id="@+id/meaning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Meaning"
+        android:textSize="20sp"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Nút next -->
+    <Button
+        android:id="@+id/nextBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next Word"/>
+</LinearLayout>
